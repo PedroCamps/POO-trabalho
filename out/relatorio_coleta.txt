@@ -1,0 +1,65 @@
+=== RELATÓRIO DE COLETA DE LIXO ===
+Gerado em: 04/07/2025 20:39:08
+
+=====================================
+ZONA: Centro da Cidade
+=====================================
+Lixeiras: 5
+Caminhões: 2
+
+--- Detalhes das Lixeiras ---
+  L1-RECICLAVEL - Tipo: Reciclável - Nível: 54,4% - Status: Normal
+  L2-RECICLAVEL - Tipo: Reciclável - Nível: 66,0% - Status: Quase cheio
+  L3-RECICLAVEL - Tipo: Reciclável - Nível: 65,6% - Status: Quase cheio
+  L4-GERAL - Tipo: Geral - Nível: 43,8% - Status: Normal
+  L5-GERAL - Tipo: Geral - Nível: 0,0% - Status: Normal
+
+--- Detalhes dos Caminhões ---
+  CAM-1 - Estratégia: Coleta Agendada - Coletas realizadas: 11
+  CAM-2 - Estratégia: Coleta Urgente - Coletas realizadas: 11
+
+=====================================
+ZONA: Bairro Residencial
+=====================================
+Lixeiras: 6
+Caminhões: 1
+
+--- Detalhes das Lixeiras ---
+  L1-ORGANICO - Tipo: Orgânico - Nível: 35,5% - Status: Normal
+  L2-ORGANICO - Tipo: Orgânico - Nível: 72,7% - Status: Quase cheio
+  L3-ORGANICO - Tipo: Orgânico - Nível: 55,4% - Status: Normal
+  L4-ORGANICO - Tipo: Orgânico - Nível: 74,4% - Status: Quase cheio
+  L5-RECICLAVEL - Tipo: Reciclável - Nível: 0,0% - Status: Normal
+  L6-RECICLAVEL - Tipo: Reciclável - Nível: 40,6% - Status: Normal
+
+--- Detalhes dos Caminhões ---
+  CAM-1 - Estratégia: Coleta Agendada - Coletas realizadas: 13
+
+=====================================
+ZONA: Zona Industrial
+=====================================
+Lixeiras: 5
+Caminhões: 1
+
+--- Detalhes das Lixeiras ---
+  L1-PERIGOSO - Tipo: Perigoso - Nível: 23,1% - Status: Normal
+  L2-PERIGOSO - Tipo: Perigoso - Nível: 31,5% - Status: Normal
+  L3-ELETRONICO - Tipo: Eletrônico - Nível: 46,6% - Status: Normal
+  L4-ELETRONICO - Tipo: Eletrônico - Nível: 55,2% - Status: Normal
+  L5-GERAL - Tipo: Geral - Nível: 32,3% - Status: Normal
+
+--- Detalhes dos Caminhões ---
+  CAM-1 - Estratégia: Coleta Urgente - Coletas realizadas: 15
+
+=====================================
+=== RESUMO GERAL ===
+=====================================
+Total de zonas: 3
+Total de lixeiras: 16
+  - Cheias (>80%): 0
+  - Quase cheias (60-80%): 4
+  - Normais (<60%): 12
+Total de caminhões: 4
+Total de coletas realizadas: 50
+
+Eficiência do sistema: 100,0%
